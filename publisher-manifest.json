@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b379d567989adc50050fa02a",
+  "owner": "yeqbrungek",
+  "repo": "page-8629a24db12ba4c54e073717",
+  "title": "DLK",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8629a24db12ba4c54e073717",
+      "a": "DLK",
+      "b": "2027最新官网",
+      "entity": "DLK",
+      "brand": "DLK",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "433f8135d89fb2eeca32c2ce3f540c52705a9e397d04b482e8cba6d2054c97d5",
+      "content": {
+        "primary_entity": "DLK",
+        "keyword1": "DLK",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，DLK 提供按月与按年两种订阅周期，并按流量、设备数量和线路类型划分套餐。基础版适合单人日常浏览，旗舰版兼顾流媒体解锁与游戏加速，团队版支持多人多设备同时在线，按需选择即可。",
+          "AI_HERO_SUBTITLE": "DLK 海外加速器套餐清晰",
+          "AI_HERO_INTRO": "DLK 是一款面向跨境访问的海外加速器，按流量与设备数量划分套餐。基础版、旗舰版与团队版覆盖从个人到小团队的使用需求，订阅周期可选月付或年付，年付更省。",
+          "AI_VISUAL_TITLE": "DLK 按需订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖单人至团队",
+          "AI_HIGHLIGHT_2": "年付方案价格更划算",
+          "AI_HIGHLIGHT_3": "客户端订阅配置简单",
+          "AI_FEATURES_TITLE": "套餐与设备匹配要点",
+          "AI_FEATURES_INTRO": "先从设备数量与每月流量两个维度出发，再确定订阅周期，避免套餐与需求不匹配。",
+          "AI_FEATURE_TITLE_1": "先定设备数量",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数选择即可。",
+          "AI_FEATURE_TITLE_2": "再看月流量",
+          "AI_FEATURE_TEXT_2": "从每月 100GB 到 1000GB，轻度浏览选小流量，追剧与下载选大流量。",
+          "AI_FEATURE_TITLE_3": "最后定周期",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付折算后单价更低，长期使用可优先考虑年付方案。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统的客户端订阅导入方式不同，请在订阅页面获取配置后，按对应客户端文档完成设置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数与节点线路上逐级提升，可按预算和使用强度对比选择。",
+          "AI_GUIDE_TITLE": "使用三步",
+          "AI_GUIDE_INTRO": "从确认需求到完成配置，只需三步即可开始使用 DLK。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TEXT_2": "查看所用系统与客户端的适配说明，确认能够完成订阅导入。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅信息，保存后即可在对应设备上使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐，即刻开始",
+          "AI_CLOSING_TEXT": "按设备数与流量需求挑一档 DLK 套餐，完成订阅配置后就能顺利使用。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。如果经常在多台设备间切换，建议选择旗舰版或团队版。同一时间超出设备上限时，部分客户端会触发连接中断。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB 适合轻度浏览和社交；旗舰版每月 300GB 适合日常视频和游戏；团队版每月 1000GB 适合多人共享或大流量下载。流量按月重置，未用完不结转。",
+          "AI_FAQ_ANSWER_3": "按年付费比按月付费节省约两个月费用。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。年付套餐适合打算长期使用的用户。",
+          "AI_FAQ_ANSWER_4": "将订阅链接导入所选客户端后更新节点列表即可。Clash 系列客户端在配置页面粘贴订阅地址，Shadowrocket 可通过扫码或手动输入添加。如遇导入失败，检查订阅链接是否完整复制。",
+          "AI_FAQ_ANSWER_5": "旗舰版和团队版提供 7x24 优先工单支持，专属客户经理仅在团队版提供。基础版用户可通过标准工单获取帮助，回复时间以工作时段为主。",
+          "AI_FAQ_QUESTION_1": "DLK 各套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "不同套餐的月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "按年付费能节省多少费用？",
+          "AI_FAQ_QUESTION_4": "如何把订阅导入客户端？",
+          "AI_FAQ_QUESTION_5": "套餐是否提供工单支持？",
+          "AI_FAQ_TITLE": "使用与套餐问答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "liannanfc.cn",
+    "host": "liannanfc.cn"
+  },
+  "file_hashes": {
+    "index.html": "363908141d19f438491ace0f2fd88ddfd61c19693c5b7ad1a5e51da178fd1140",
+    "sitemap.xml": "a4c43175a545da89f0835ef8f760282cbf6b58e75293107b4ec80ee1d9436b2f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e2343bdcca483114c1a46cfea071d4e0b14a5370f3607d8a13e880015a4d952b",
+    "robots.txt": "b60604cc345cac11e471ec706fbe6f32ea421cec69fc71de5b7bc6428e30bd9f",
+    "efa87043e14f740b71ff7b0a0580d591.txt": "0630541a7868b807ec195d3301248d5fc959afc1f8294acc3c1a329ea48d83b5"
+  },
+  "revision": "f3c35cfd0671ed8708cec44dd12792695236a1b125a0efa0b63dea1c870be895"
+}
